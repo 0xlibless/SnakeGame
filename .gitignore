@@ -1,0 +1,17 @@
+snake
+
+*.o
+*.a
+*.so
+*.out
+
+*.dSYM/
+*.su
+
+.vscode/
+
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
